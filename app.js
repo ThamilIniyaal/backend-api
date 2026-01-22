@@ -31,6 +31,6 @@ app.get("/", (req, res) => {
   res.send("Backend API is live 🚀");
 });
 
-app.listen(PORT, () => {
+app.listen(PORT, "0.0.0.0", () => {
   console.log(`Backend running on port ${PORT}`);
 });
